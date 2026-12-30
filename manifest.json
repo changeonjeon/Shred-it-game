@@ -1,0 +1,19 @@
+{
+  "name": "SHRED IT! 파쇄왕",
+  "short_name": "파쇄왕",
+  "description": "빨간 고지서·잔소리 종이를 찢고 구겨 파쇄기에 넣어 황금 가루로 날리는 스트레스 해소 게임",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#c5f1e2",
+  "theme_color": "#c5f1e2",
+  "categories": ["games", "entertainment", "casual"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
